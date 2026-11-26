@@ -1,8 +1,8 @@
-# [499th / Bronze Medal] 0.958 Public / 0.943 Private — 4-Family Rank Ensemble, LLM Report Mining & Honest Split-Half Validation on the 58 Gold Studies
+# [472nd / Bronze Medal] 0.958 Public / 0.943 Private — 4-Family Rank Ensemble, LLM Report Mining & Honest Split-Half Validation on the 58 Gold Studies
 
 First, thank you to RSNA and Kaggle for hosting a clinically realistic MRI competition, and to the community contributors whose public work raised the bar across the board (**nartaa**, **heliosli**, **goodpjw2008**, **dreaddevelopment**, and **varshithakolupuri**).
 
-Below is a summary of our **499th place / Bronze Medal (`0.958` Public / `0.943` Private)** solution, including what actually moved the score across 112 submissions, how we mined multilingual radiology reports with LLM yes/no logit probing (`+0.22` AUC over regex), and how we audited contamination on the 58 expert-labelled studies using a 600-split held-out protocol.
+Below is a summary of our **472nd place / Bronze Medal (`0.958` Public / `0.943` Private)** solution, including what actually moved the score across 112 submissions, how we mined multilingual radiology reports with LLM yes/no logit probing (`+0.22` AUC over regex), and how we audited contamination on the 58 expert-labelled studies using a 600-split held-out protocol.
 
 ---
 
@@ -10,7 +10,7 @@ Below is a summary of our **499th place / Bronze Medal (`0.958` Public / `0.943`
 
 | Metric / Choice | Value |
 | :--- | :--- |
-| **Final Standing** | **499 / 6,425 (Top 7.8% — Bronze Medal)** |
+| **Final Standing** | **472 / 6,299 (Top 7.5% — Bronze Medal)** |
 | **Best Public / Private Score** | **`0.958` Public / `0.943` Private** |
 | **Selected Submissions** | **`v90`** (`W_S6 = 0.20`, neutral Stage 3 anchor) & **`v96-a`** (`W_S6 = 0.35`, R6-lean Stage 3) — both scored **`0.943` Private** |
 | **Total Runtime (Hidden Test)** | ~8.2–8.5 hours on 1x T4 GPU (guarded by per-stage wall-clock deadlines at `8.40 h` / `8.55 h`) |

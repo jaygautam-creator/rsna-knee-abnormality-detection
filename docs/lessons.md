@@ -66,7 +66,7 @@ What worked, what didn't, and what we would do differently. The chronological de
 
 ## What separated top-5 gold solutions from our stack
 
-Comparing our pipeline (`0.958` public / `0.943` private, 499th) against the [5th-place write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/5th-place-solution) highlights four concrete gaps that post-hoc rank blending could not close:
+Comparing our pipeline (`0.958` public / `0.943` private, 472nd) against the [5th-place write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/5th-place-solution) highlights four concrete gaps that post-hoc rank blending could not close:
 
 1. **Bone-segmentation-anchored anatomical ROI crops (2x effective resolution):** Our models saw full-field volumes or a fixed `0.8` center crop (`Raptor-224`). The 5th-place team ran a bone-segmentation model to anchor high-resolution crops on the **patellofemoral joint**, **medial/lateral compartments**, and **central knee joint**, directly addressing our weakest compartments (`PF OA`, `Lateral OA`, `Lateral Meniscus`).
 2. **Tri-modal soft labels + iterative OOF pseudo-labeling:** We mined reports with a text LLM (`Qwen3-4B`) once. The 5th-place team combined (a) LLM report extraction, (b) vision-model interpretations of selected MRI slices, and (c) iterative out-of-fold teacher pseudo-labels from earlier image models.
